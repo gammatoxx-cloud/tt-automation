@@ -21,7 +21,7 @@ jobs:
           ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
           ZERNIO_TIKTOK_ACCOUNT_ID: ${{ secrets.ZERNIO_TIKTOK_ACCOUNT_ID }}
           ALERT_WEBHOOK: ${{ secrets.ALERT_WEBHOOK }}
-          POSTS_PER_RUN: '2'
+          POSTS_PER_RUN: '1'
         run: node scripts/post-next.mjs
       - name: Commit updated queue
         run: |
