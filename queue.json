@@ -222,7 +222,7 @@
   },
   {
     "id": "slideshow-015",
-    "status": "pending",
+    "status": "posted",
     "topic": "Search and Filter UI Done Right",
     "title": "People can't find what you already built",
     "caption": "You spent weeks building features nobody can find. Search that only fires on enter, filters buried behind a tiny icon, and a dead-end \"no results\" screen will hide your best work.\n\nHere's what actually helps people find stuff:\n\n- Show results as they type. Every keystroke narrows the list.\n- Put filters where people look. A left rail on desktop, a sheet on mobile.\n- Design the empty state. \"No results\" should offer a way out, not a wall.\n- Show what's applied as chips, with one clear-all to reset.\n\nGood search feels invisible. Bad search makes people think you never built the thing they came for.\n\nBrowse design skills for any AI builder → skillsui.app\n\n#uidesign #ux #productdesign #designtips #webdesign",
@@ -235,7 +235,7 @@
       "https://raw.githubusercontent.com/gammatoxx-cloud/tt-automation/main/slides/slideshow-015/6.png"
     ],
     "created_at": "2026-08-28",
-    "posted_at": null
+    "posted_at": "2026-08-28T22:42:10.954Z"
   },
   {
     "id": "slideshow-016",
