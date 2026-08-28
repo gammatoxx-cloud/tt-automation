@@ -239,7 +239,7 @@
   },
   {
     "id": "slideshow-016",
-    "status": "pending",
+    "status": "posted",
     "topic": "Settings Pages That Don't Overwhelm",
     "title": "Your settings page is where good UX goes to die",
     "caption": "Settings pages have a way of turning into a junk drawer. One long list of toggles, no order, and a delete-account button sitting right next to your display name.\n\nA few things keep it sane:\n\n- Group by category so people scan headers, not hunt every row.\n- Pick defaults most people never have to touch.\n- Pull destructive actions out. Own section, real confirm step.\n- Once the list gets long, add search.\n\nThe goal is simple. Someone lands on the page and finds the one thing they came for in a couple seconds. That's it.\n\nBrowse design skills for any AI builder → skillsui.app\n\n#uidesign #ux #productdesign #designtips #settings",
@@ -252,7 +252,7 @@
       "https://raw.githubusercontent.com/gammatoxx-cloud/tt-automation/main/slides/slideshow-016/6.png"
     ],
     "created_at": "2026-08-28",
-    "posted_at": null
+    "posted_at": "2026-08-28T23:48:34.690Z"
   },
   {
     "id": "slideshow-017",
