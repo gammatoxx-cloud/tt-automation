@@ -253,5 +253,22 @@
     ],
     "created_at": "2026-08-28",
     "posted_at": null
+  },
+  {
+    "id": "slideshow-017",
+    "status": "pending",
+    "topic": "Depth Without Drop Shadows",
+    "title": "You reach for a drop shadow way too fast",
+    "caption": "Something feels flat, so you slap a drop shadow on it. Then everything has a shadow and the whole UI looks foggy.\n\nYou can build real depth without a single shadow:\n\n- Step your backgrounds. Each layer forward gets a touch lighter.\n- Let a 1px border separate a card from the page.\n- Stack and overlap panels so they read as layers.\n- Save actual shadows for things that truly float. Menus, popovers, dialogs.\n\nFlat-but-not-flat reads as intentional. A pile of shadows reads as a default you never questioned.\n\nBrowse design skills for any AI builder → skillsui.app\n\n#uidesign #ux #productdesign #designtips #ui",
+    "images": [
+      "https://raw.githubusercontent.com/gammatoxx-cloud/tt-automation/main/slides/slideshow-017/1.png",
+      "https://raw.githubusercontent.com/gammatoxx-cloud/tt-automation/main/slides/slideshow-017/2.png",
+      "https://raw.githubusercontent.com/gammatoxx-cloud/tt-automation/main/slides/slideshow-017/3.png",
+      "https://raw.githubusercontent.com/gammatoxx-cloud/tt-automation/main/slides/slideshow-017/4.png",
+      "https://raw.githubusercontent.com/gammatoxx-cloud/tt-automation/main/slides/slideshow-017/5.png",
+      "https://raw.githubusercontent.com/gammatoxx-cloud/tt-automation/main/slides/slideshow-017/6.png"
+    ],
+    "created_at": "2026-08-28",
+    "posted_at": null
   }
 ]
